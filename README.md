@@ -1,10 +1,13 @@
 # Floating Community Centre – Power & Control System
+**University:** The University of Queensland (UQ)
 
-University:The University of Queensland (UQ)  
-Course: ENGG1100 – Introduction to Engineering  
-Year: 2026  
-Project Type: Team-based Engineering Prototype  
-My Role:Power & Control Subsystem
+**Course:** ENGG1100 – Introduction to Engineering
+
+**Year:** 2026
+
+**Project Type:** Team-based Engineering Prototype
+
+**My Role:** Power & Control Subsystem
 
 ## Project Overview
 
